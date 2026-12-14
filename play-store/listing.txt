@@ -1,0 +1,33 @@
+APP NAME
+Mindful Pause
+
+SHORT DESCRIPTION
+Pause and breathe before opening apps you tend to open on autopilot.
+
+FULL DESCRIPTION
+Add a moment to think before you scroll. Mindful Pause shows a breathing countdown and an intention prompt when you open an app you’ve selected.
+
+Choose the apps you want to pause before opening. Set a 5-, 10-, or 15-second pause. You can close the app immediately or wait for the countdown and continue for 5, 10, or 15 minutes.
+
+Try a breathing practice anytime from the dashboard. In Activity, see how many times today you closed an app or chose to continue.
+
+App selections, settings, and activity stay on your device. Mindful Pause uses Android Usage Access to detect when a selected app opens and Display over other apps to show the pause. You can turn monitoring off anytime from the dashboard.
+
+SCREENSHOT ORDER AND OPTIONAL CAPTIONS
+1. Native Android overlay — Take a breath before you scroll.
+2. App picker — Choose which apps get a pause.
+3. Settings — Set your pause and continue window.
+4. Activity — See what you chose today.
+Capture the redesigned app on a real device or emulator for these screenshots.
+
+FEATURE GRAPHIC ALT TEXT
+A breath before you scroll, set beside concentric lavender and coral breathing rings.
+
+FOREGROUND SERVICE DECLARATION DRAFT
+When the user enables monitoring, the app starts a foreground service to detect selected app launches and show the breathing pause promptly, including when the Mindful Pause app is closed. The service posts an ongoing notification and stops when the user turns monitoring off. The feature needs timely launch detection while monitoring is enabled.
+For the demo, record enabling permissions and monitoring, the ongoing notification, opening a selected app, the pause overlay, and turning monitoring off.
+
+PLAY CONSOLE REFERENCES
+https://support.google.com/googleplay/android-developer/answer/9859152
+https://support.google.com/googleplay/android-developer/answer/9866151
+https://support.google.com/googleplay/android-developer/answer/13392821

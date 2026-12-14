@@ -9,12 +9,46 @@
 /* Begin PBXBuildFile section */
 		0C80B921A6F3F58F76C31292 /* libPods-FrictionBlocker.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 5DCACB8F33CDC322A6C60F78 /* libPods-FrictionBlocker.a */; };
 		13B07FBF1A68108700A75B9A /* Images.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 13B07FB51A68108700A75B9A /* Images.xcassets */; };
+		31B573C1E09007AC9EB3EE3C /* ScreenTimeMonitor.appex in Embed App Extensions */ = {isa = PBXBuildFile; fileRef = 75C4C968E3835085F40E2F16 /* ScreenTimeMonitor.appex */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		37BE83BD7F9A7DC8A01A4379 /* MindfulScreenTime.swift in Sources */ = {isa = PBXBuildFile; fileRef = A927FE193CC16F7FEC192223 /* MindfulScreenTime.swift */; };
+		562D4D023049AD8127EED32D /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = E627B40AF2B4D342C4B518F5 /* PrivacyInfo.xcprivacy */; };
+		5AA78492D21582B61466212B /* ScreenTimeMonitor.swift in Sources */ = {isa = PBXBuildFile; fileRef = E834B681A71674057B3395E7 /* ScreenTimeMonitor.swift */; };
+		5D64907A07C1E82CC6DC05D3 /* ScreenTimeState.swift in Sources */ = {isa = PBXBuildFile; fileRef = AF6DDCAE506A05B32F066C18 /* ScreenTimeState.swift */; };
 		761780ED2CA45674006654EE /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 761780EC2CA45674006654EE /* AppDelegate.swift */; };
 		761780EF2CA45674006654EF /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 761780EE2CA45674006654EF /* SceneDelegate.swift */; };
+		78EDDBFADC530AC5DCF7A03E /* ScreenTimeState.swift in Sources */ = {isa = PBXBuildFile; fileRef = AF6DDCAE506A05B32F066C18 /* ScreenTimeState.swift */; };
 		81AB9BB82411601600AC10FF /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */; };
+		8A04C29ABB7C834DF0AC5BBE /* MindfulScreenTimeModule.mm in Sources */ = {isa = PBXBuildFile; fileRef = A3FB9212B665FE06ABEAB962 /* MindfulScreenTimeModule.mm */; };
+		E7560FF5D9E9FD54657B4C68 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = F98CC362679601B985E579CA /* Foundation.framework */; };
+		F2B97BB12F46A951ABE4A182 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 13B07FB81A68108700A75B9A /* PrivacyInfo.xcprivacy */; };
 /* End PBXBuildFile section */
 
+/* Begin PBXContainerItemProxy section */
+		BFF665CF70836FA96AF04F3E /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 83CBB9F71A601CBA00E9B192 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = FC3F8C61B98BB5C05BE79D24;
+			remoteInfo = ScreenTimeMonitor;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		E013E5B8E203B857D49AE710 /* Embed App Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				31B573C1E09007AC9EB3EE3C /* ScreenTimeMonitor.appex in Embed App Extensions */,
+			);
+			name = "Embed App Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
 /* Begin PBXFileReference section */
+		1396EDE6D05E9E8620C0DD3E /* Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; name = Info.plist; path = ScreenTimeMonitor/Info.plist; sourceTree = "<group>"; };
 		13B07F961A680F5B00A75B9A /* FrictionBlocker.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = FrictionBlocker.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		13B07FB51A68108700A75B9A /* Images.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; name = Images.xcassets; path = FrictionBlocker/Images.xcassets; sourceTree = "<group>"; };
 		13B07FB61A68108700A75B9A /* Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; name = Info.plist; path = FrictionBlocker/Info.plist; sourceTree = "<group>"; };
@@ -22,10 +56,18 @@
 		3B4392A12AC88292D35C810B /* Pods-FrictionBlocker.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-FrictionBlocker.debug.xcconfig"; path = "Target Support Files/Pods-FrictionBlocker/Pods-FrictionBlocker.debug.xcconfig"; sourceTree = "<group>"; };
 		5709B34CF0A7D63546082F79 /* Pods-FrictionBlocker.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-FrictionBlocker.release.xcconfig"; path = "Target Support Files/Pods-FrictionBlocker/Pods-FrictionBlocker.release.xcconfig"; sourceTree = "<group>"; };
 		5DCACB8F33CDC322A6C60F78 /* libPods-FrictionBlocker.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = "libPods-FrictionBlocker.a"; sourceTree = BUILT_PRODUCTS_DIR; };
+		75C4C968E3835085F40E2F16 /* ScreenTimeMonitor.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = ScreenTimeMonitor.appex; sourceTree = BUILT_PRODUCTS_DIR; };
 		761780EC2CA45674006654EE /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = AppDelegate.swift; path = FrictionBlocker/AppDelegate.swift; sourceTree = "<group>"; };
 		761780EE2CA45674006654EF /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = SceneDelegate.swift; path = FrictionBlocker/SceneDelegate.swift; sourceTree = "<group>"; };
 		81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.storyboard; name = LaunchScreen.storyboard; path = FrictionBlocker/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		A3FB9212B665FE06ABEAB962 /* MindfulScreenTimeModule.mm */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.cpp.objcpp; name = MindfulScreenTimeModule.mm; path = FrictionBlocker/MindfulScreenTimeModule.mm; sourceTree = "<group>"; };
+		A632FE41EAD116D308E48CEA /* ScreenTime.entitlements */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.entitlements; name = ScreenTime.entitlements; path = FrictionBlocker/ScreenTime.entitlements; sourceTree = "<group>"; };
+		A927FE193CC16F7FEC192223 /* MindfulScreenTime.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = MindfulScreenTime.swift; path = FrictionBlocker/MindfulScreenTime.swift; sourceTree = "<group>"; };
+		AF6DDCAE506A05B32F066C18 /* ScreenTimeState.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ScreenTimeState.swift; path = FrictionBlocker/ScreenTimeState.swift; sourceTree = "<group>"; };
+		E627B40AF2B4D342C4B518F5 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xml; name = PrivacyInfo.xcprivacy; path = ScreenTimeMonitor/PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		E834B681A71674057B3395E7 /* ScreenTimeMonitor.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ScreenTimeMonitor.swift; path = ScreenTimeMonitor/ScreenTimeMonitor.swift; sourceTree = "<group>"; };
 		ED297162215061F000B7C4FE /* JavaScriptCore.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = JavaScriptCore.framework; path = System/Library/Frameworks/JavaScriptCore.framework; sourceTree = SDKROOT; };
+		F98CC362679601B985E579CA /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = System/Library/Frameworks/Foundation.framework; sourceTree = SDKROOT; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -34,6 +76,14 @@
 			buildActionMask = 2147483647;
 			files = (
 				0C80B921A6F3F58F76C31292 /* libPods-FrictionBlocker.a in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		95BB5D8D9FF107AA81A01534 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E7560FF5D9E9FD54657B4C68 /* Foundation.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -58,8 +108,17 @@
 			children = (
 				ED297162215061F000B7C4FE /* JavaScriptCore.framework */,
 				5DCACB8F33CDC322A6C60F78 /* libPods-FrictionBlocker.a */,
+				759BE29B2D9A075325A9FD55 /* iOS */,
 			);
 			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		759BE29B2D9A075325A9FD55 /* iOS */ = {
+			isa = PBXGroup;
+			children = (
+				F98CC362679601B985E579CA /* Foundation.framework */,
+			);
+			name = iOS;
 			sourceTree = "<group>";
 		};
 		832341AE1AAA6A7D00B99B32 /* Libraries */ = {
@@ -77,6 +136,7 @@
 				83CBBA001A601CBA00E9B192 /* Products */,
 				2D16E6871FA4F8E400B85C8A /* Frameworks */,
 				BBD78D7AC51CEA395F1C20DB /* Pods */,
+				CB36FA9216158E3F8AE1C766 /* Screen Time */,
 			);
 			indentWidth = 2;
 			sourceTree = "<group>";
@@ -87,6 +147,7 @@
 			isa = PBXGroup;
 			children = (
 				13B07F961A680F5B00A75B9A /* FrictionBlocker.app */,
+				75C4C968E3835085F40E2F16 /* ScreenTimeMonitor.appex */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -98,6 +159,20 @@
 				5709B34CF0A7D63546082F79 /* Pods-FrictionBlocker.release.xcconfig */,
 			);
 			path = Pods;
+			sourceTree = "<group>";
+		};
+		CB36FA9216158E3F8AE1C766 /* Screen Time */ = {
+			isa = PBXGroup;
+			children = (
+				AF6DDCAE506A05B32F066C18 /* ScreenTimeState.swift */,
+				A927FE193CC16F7FEC192223 /* MindfulScreenTime.swift */,
+				A3FB9212B665FE06ABEAB962 /* MindfulScreenTimeModule.mm */,
+				E834B681A71674057B3395E7 /* ScreenTimeMonitor.swift */,
+				A632FE41EAD116D308E48CEA /* ScreenTime.entitlements */,
+				1396EDE6D05E9E8620C0DD3E /* Info.plist */,
+				E627B40AF2B4D342C4B518F5 /* PrivacyInfo.xcprivacy */,
+			);
+			name = "Screen Time";
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -114,15 +189,34 @@
 				00DD1BFF1BD5951E006B06BC /* Bundle React Native code and images */,
 				00EEFC60759A1932668264C0 /* [CP] Embed Pods Frameworks */,
 				E235C05ADACE081382539298 /* [CP] Copy Pods Resources */,
+				E013E5B8E203B857D49AE710 /* Embed App Extensions */,
 			);
 			buildRules = (
 			);
 			dependencies = (
+				496E2754A7C875FB9859CFF0 /* PBXTargetDependency */,
 			);
 			name = FrictionBlocker;
 			productName = FrictionBlocker;
 			productReference = 13B07F961A680F5B00A75B9A /* FrictionBlocker.app */;
 			productType = "com.apple.product-type.application";
+		};
+		FC3F8C61B98BB5C05BE79D24 /* ScreenTimeMonitor */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 7EA957EE00070D60C5FE916A /* Build configuration list for PBXNativeTarget "ScreenTimeMonitor" */;
+			buildPhases = (
+				B650BE02ABDE9EE81F38DD2A /* Sources */,
+				95BB5D8D9FF107AA81A01534 /* Frameworks */,
+				F92C528B93275F1D6FEA5907 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ScreenTimeMonitor;
+			productName = ScreenTimeMonitor;
+			productReference = 75C4C968E3835085F40E2F16 /* ScreenTimeMonitor.appex */;
+			productType = "com.apple.product-type.app-extension";
 		};
 /* End PBXNativeTarget section */
 
@@ -134,6 +228,24 @@
 				TargetAttributes = {
 					13B07F861A680F5B00A75B9A = {
 						LastSwiftMigration = 1120;
+						SystemCapabilities = {
+							com.apple.ApplicationGroups.iOS = {
+								enabled = 1;
+							};
+							com.apple.FamilyControls = {
+								enabled = 1;
+							};
+						};
+					};
+					FC3F8C61B98BB5C05BE79D24 = {
+						SystemCapabilities = {
+							com.apple.ApplicationGroups.iOS = {
+								enabled = 1;
+							};
+							com.apple.FamilyControls = {
+								enabled = 1;
+							};
+						};
 					};
 				};
 			};
@@ -151,6 +263,7 @@
 			projectRoot = "";
 			targets = (
 				13B07F861A680F5B00A75B9A /* FrictionBlocker */,
+				FC3F8C61B98BB5C05BE79D24 /* ScreenTimeMonitor */,
 			);
 		};
 /* End PBXProject section */
@@ -162,6 +275,15 @@
 			files = (
 				81AB9BB82411601600AC10FF /* LaunchScreen.storyboard in Resources */,
 				13B07FBF1A68108700A75B9A /* Images.xcassets in Resources */,
+				F2B97BB12F46A951ABE4A182 /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F92C528B93275F1D6FEA5907 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				562D4D023049AD8127EED32D /* PrivacyInfo.xcprivacy in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -249,10 +371,31 @@
 			files = (
 				761780ED2CA45674006654EE /* AppDelegate.swift in Sources */,
 				761780EF2CA45674006654EF /* SceneDelegate.swift in Sources */,
+				78EDDBFADC530AC5DCF7A03E /* ScreenTimeState.swift in Sources */,
+				37BE83BD7F9A7DC8A01A4379 /* MindfulScreenTime.swift in Sources */,
+				8A04C29ABB7C834DF0AC5BBE /* MindfulScreenTimeModule.mm in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B650BE02ABDE9EE81F38DD2A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5D64907A07C1E82CC6DC05D3 /* ScreenTimeState.swift in Sources */,
+				5AA78492D21582B61466212B /* ScreenTimeMonitor.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		496E2754A7C875FB9859CFF0 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = ScreenTimeMonitor;
+			target = FC3F8C61B98BB5C05BE79D24 /* ScreenTimeMonitor */;
+			targetProxy = BFF665CF70836FA96AF04F3E /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
 		13B07F941A680F5B00A75B9A /* Debug */ = {
@@ -261,10 +404,12 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_ENTITLEMENTS = FrictionBlocker/ScreenTime.entitlements;
+				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				ENABLE_BITCODE = NO;
 				INFOPLIST_FILE = FrictionBlocker/Info.plist;
-				IPHONEOS_DEPLOYMENT_TARGET = 15.1;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -275,7 +420,7 @@
 					"-ObjC",
 					"-lc++",
 				);
-				PRODUCT_BUNDLE_IDENTIFIER = "org.reactjs.native.example.$(PRODUCT_NAME:rfc1034identifier)";
+				PRODUCT_BUNDLE_IDENTIFIER = "$(MINDFUL_BUNDLE_ID)";
 				PRODUCT_NAME = FrictionBlocker;
 				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
 				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
@@ -291,9 +436,11 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_ENTITLEMENTS = FrictionBlocker/ScreenTime.entitlements;
+				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				INFOPLIST_FILE = FrictionBlocker/Info.plist;
-				IPHONEOS_DEPLOYMENT_TARGET = 15.1;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -304,7 +451,7 @@
 					"-ObjC",
 					"-lc++",
 				);
-				PRODUCT_BUNDLE_IDENTIFIER = "org.reactjs.native.example.$(PRODUCT_NAME:rfc1034identifier)";
+				PRODUCT_BUNDLE_IDENTIFIER = "$(MINDFUL_BUNDLE_ID)";
 				PRODUCT_NAME = FrictionBlocker;
 				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
 				SWIFT_VERSION = 5.0;
@@ -312,6 +459,27 @@
 				VERSIONING_SYSTEM = "apple-generic";
 			};
 			name = Release;
+		};
+		5E9581E381060691011E9662 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_ENTITLEMENTS = FrictionBlocker/ScreenTime.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = ScreenTimeMonitor/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(MINDFUL_BUNDLE_ID).ScreenTimeMonitor";
+				PRODUCT_NAME = ScreenTimeMonitor;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
 		};
 		83CBBA201A601CBA00E9B192 /* Debug */ = {
 			isa = XCBuildConfiguration;
@@ -372,8 +540,14 @@
 					"\"$(TOOLCHAIN_DIR)/usr/lib/swift/$(PLATFORM_NAME)\"",
 					"\"$(inherited)\"",
 				);
+				MINDFUL_APP_GROUP = "group.$(MINDFUL_BUNDLE_ID)";
+				MINDFUL_BUNDLE_ID = org.reactjs.native.example.FrictionBlocker;
 				MTL_ENABLE_DEBUG_INFO = YES;
 				ONLY_ACTIVE_ARCH = YES;
+				OTHER_CFLAGS = (
+					"$(inherited)",
+					"-DRCT_REMOVE_LEGACY_ARCH=1",
+				);
 				OTHER_CPLUSPLUSFLAGS = (
 					"$(OTHER_CFLAGS)",
 					"-DFOLLY_NO_CONFIG",
@@ -381,8 +555,13 @@
 					"-DFOLLY_USE_LIBCPP=1",
 					"-DFOLLY_CFG_NO_COROUTINES=1",
 					"-DFOLLY_HAVE_CLOCK_GETTIME=1",
+					"-DRCT_REMOVE_LEGACY_ARCH=1",
 				);
+				PODFILE_DIR = "$(SRCROOT)";
+				REACT_NATIVE_PATH = "${PODS_ROOT}/../../node_modules/react-native";
 				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) DEBUG";
+				USE_HERMES = true;
 			};
 			name = Debug;
 		};
@@ -438,7 +617,13 @@
 					"\"$(TOOLCHAIN_DIR)/usr/lib/swift/$(PLATFORM_NAME)\"",
 					"\"$(inherited)\"",
 				);
+				MINDFUL_APP_GROUP = "group.$(MINDFUL_BUNDLE_ID)";
+				MINDFUL_BUNDLE_ID = org.reactjs.native.example.FrictionBlocker;
 				MTL_ENABLE_DEBUG_INFO = NO;
+				OTHER_CFLAGS = (
+					"$(inherited)",
+					"-DRCT_REMOVE_LEGACY_ARCH=1",
+				);
 				OTHER_CPLUSPLUSFLAGS = (
 					"$(OTHER_CFLAGS)",
 					"-DFOLLY_NO_CONFIG",
@@ -446,8 +631,34 @@
 					"-DFOLLY_USE_LIBCPP=1",
 					"-DFOLLY_CFG_NO_COROUTINES=1",
 					"-DFOLLY_HAVE_CLOCK_GETTIME=1",
+					"-DRCT_REMOVE_LEGACY_ARCH=1",
 				);
+				PODFILE_DIR = "$(SRCROOT)";
+				REACT_NATIVE_PATH = "${PODS_ROOT}/../../node_modules/react-native";
 				SDKROOT = iphoneos;
+				USE_HERMES = true;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		E287905A341FC6EC814F1240 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_ENTITLEMENTS = FrictionBlocker/ScreenTime.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = ScreenTimeMonitor/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(MINDFUL_BUNDLE_ID).ScreenTimeMonitor";
+				PRODUCT_NAME = ScreenTimeMonitor;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
 				VALIDATE_PRODUCT = YES;
 			};
 			name = Release;
@@ -460,6 +671,15 @@
 			buildConfigurations = (
 				13B07F941A680F5B00A75B9A /* Debug */,
 				13B07F951A680F5B00A75B9A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		7EA957EE00070D60C5FE916A /* Build configuration list for PBXNativeTarget "ScreenTimeMonitor" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E287905A341FC6EC814F1240 /* Release */,
+				5E9581E381060691011E9662 /* Debug */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
